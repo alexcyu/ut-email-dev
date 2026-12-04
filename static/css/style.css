@@ -30,6 +30,10 @@ body{
     background-image: linear-gradient(to top, black, #071e4e);
 }
 
+.footer > div:not(:last-child){
+    margin-bottom: 10px;
+}
+
 .footer-logo{
     display: flex;
     justify-content: center; 
@@ -41,12 +45,19 @@ body{
     max-width: 100%;
 }
 
+.footer-social-link-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 .footer-social{
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
     max-width: 100%;
+    margin-bottom: 10px;
 }
 
 .social-icon{
@@ -61,6 +72,10 @@ body{
     width: 2.5rem;
 }
 
+.social-icon:not(:last-child){
+        margin-right: 5px;
+    }
+
 .social-icon-svg{
     height: 1.425rem;
     width: 1.425rem;
@@ -71,6 +86,20 @@ body{
     width: 1.425rem;
     left: 50%;
     top: 50%;
+}
+
+.footer-links{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.footer-link:not(:last-child){
+    margin-right: 5px;
+}
+
+.footer-anchor{
+    color: white;
 }
 
 @media (min-width: 768px) {
@@ -144,7 +173,7 @@ body{
         flex-direction: row;
         justify-content: center;
         align-items: center;
-        max-width: 70%;
+        max-width: 100%;
     }
 
     .social-icon{
@@ -173,6 +202,30 @@ body{
 
     .social-icon:not(:last-child){
         margin-right: 10px;
+    }
+
+    .social-icon::last-child{
+        margin-right: 20px;
+    }
+
+    .footer-social-link-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .footer-links{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .footer-link:not(:last-child){
+        margin-right: 10px;
+    }
+
+    .footer-anchor{
+        color: white;
     }
 
 }
